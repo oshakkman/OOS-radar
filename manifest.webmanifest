@@ -1,7 +1,7 @@
 {
-  "name": "OOS Radar",
-  "short_name": "OOS Radar",
-  "description": "Personal job-search coach",
+  "name": "Radar by OOS",
+  "short_name": "Radar",
+  "description": "Personal job-search coach. An OOS product.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
